@@ -1,5 +1,5 @@
-# Lite Chat
-A lightweight chatbot for iOS 26 using Shortcuts and the Apple Intelligence on device model.
+# Better Siri
+A lightweight chatbot for iOS 27 using Shortcuts and the Apple Intelligence on device model.
 
 ## What it can do
 Chat, with follow-up reponses
@@ -7,10 +7,11 @@ Chat, with follow-up reponses
 It can also store history
 - And you can continue where you left off!
 
-A clearer user interface compared to previous versions
-- Simpler user experience
-- Easier to configure the settings
+It can even do thinking!
+- Or at least, mimic CoT reasoning.
 
-## Known issues
-Context Window is quite small ([4096](https://developer.apple.com/documentation/FoundationModels/generating-content-and-performing-tasks-with-foundation-models#:~:text=supports%20up%20to-,4%2C096,-tokens.%20A%20single) tokens)
-- Currently no workaround for this, though summarizing older queries and replies may be implemented soon.
+## Why?
+With iOS 27 making Siri decent, why does this shortcut still exist?
+
+It turns out that, for iPhones without AFM 3 Core Advanced, Siri will usually default to using private cloud compute.
+- This shortcut runs entirely on-device, without internet access.
